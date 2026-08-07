@@ -1,0 +1,10 @@
+{
+  "name": "DECIMEN - Fountain QR File Transfer",
+  "description": "Air-gapped optical file transfer using Fountain QR codes between devices via screen and camera without Wi-Fi, Bluetooth, or cables.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
